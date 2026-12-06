@@ -1,5 +1,9 @@
 # PloverCRM video
 
+## HyperFrames v3 review
+
+[Download the v3 review reel](https://raw.githubusercontent.com/asimwebplover-creator/new-video/main/PloverCRM-v3-review.mp4). The first 16 seconds show the narrated lead workflow. Four held styleframes follow.
+
 [Download the revised motion cut (MP4)](https://raw.githubusercontent.com/asimwebplover-creator/new-video/main/PloverCRM-v2.mp4) and open it in your video player.
 
 The revised cut runs 1 minute 57 seconds at 1920 × 1080 and 30 fps. It uses 31 shots timed to the original narration.
