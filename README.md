@@ -1,5 +1,11 @@
 # PloverCRM video
 
+## Follow the Lead
+
+[Download the HyperFrames variation (MP4)](https://raw.githubusercontent.com/asimwebplover-creator/new-video/main/PloverCRM-Follow-the-Lead.mp4)
+
+This two-minute edit follows an inquiry from intake to follow-up. The kinetic titles, illustrated signal, and actual product screens were assembled in HyperFrames at 1080p and 30 fps.
+
 ## Fresh HyperFrames cut
 
 [Download the PloverCRM film (MP4)](https://raw.githubusercontent.com/asimwebplover-creator/new-video/main/PloverCRM-Fresh-HyperFrames.mp4)
