@@ -1,5 +1,11 @@
 # PloverCRM video
 
+## Fresh HyperFrames cut
+
+[Download the PloverCRM film (MP4)](https://raw.githubusercontent.com/asimwebplover-creator/new-video/main/PloverCRM-Fresh-HyperFrames.mp4)
+
+The full film runs 2 minutes at 1920 × 1080 and 30 fps. This cut uses a fresh voiceover from the supplied script and real PloverCRM desktop and mobile screens.
+
 ## HyperFrames v3 review
 
 [Download the v3 review reel](https://raw.githubusercontent.com/asimwebplover-creator/new-video/main/PloverCRM-v3-review.mp4). The first 16 seconds show the narrated lead workflow. Four held styleframes follow.
