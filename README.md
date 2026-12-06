@@ -1,5 +1,5 @@
 # PloverCRM video
 
-The product video is 1 minute 57 seconds long, exported at 1920 × 1080 and 30 fps with H.264 video and AAC audio.
+[Download PloverCRM.mp4](https://raw.githubusercontent.com/asimwebplover-creator/new-video/main/PloverCRM.mp4) and open it in your video player.
 
-[Download PloverCRM.mp4 from the v1 release](../../releases/download/plovercrm-video-v1/PloverCRM.mp4)
+The product video is 1 minute 57 seconds long, exported at 1920 × 1080 and 30 fps with H.264 video and AAC audio.
